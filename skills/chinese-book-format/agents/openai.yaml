@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文书稿排版"
+  short_description: "按书稿规范检查或调整标题、正文、图表、参考文献及多篇并引脚注"
+  default_prompt: "请用 $chinese-book-format 统一这份书稿的格式，保留原文观点和数据，将同处并引的文献逐篇拆为独立脚注。"
