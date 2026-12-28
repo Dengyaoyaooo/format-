@@ -1,5 +1,5 @@
 # 中文书稿排版 · 杨门专属 1.0 版
-#杨门圣经，所有熟记！
+杨门圣经，所有熟记！
 
 用 Codex 检查或统一中文学术书稿的标题、正文、图表和脚注。规则适用于本套书稿，具体排法见[格式要求](skills/chinese-book-format/references/format.md)。
 
